@@ -4,8 +4,12 @@
 
 Data should come from a database that uses at least three tables and include at least 40 records (across all tables)
 
+**Tables:**
+
 **Admin Table- userId, firstName, lastName, cardNumber**
+
 **Candy Table-  candyName, allergies, Ingredients**
+
 **Checkout Table- userId, candyId, priceId, shippingDate**
  
 **Users should be able to: **
