@@ -1,11 +1,12 @@
 # Team Project Description
 
-Create an online catalog - Candy Catalog
+**Create an online catalog - Candy Catalog**
 
 Data should come from a database that uses at least three tables and include at least 40 records (across all tables)
-Admin Table- userId, firstName, lastName, cardNumber, 
-Candy Table-  candyName, allergies, Ingredients
-Checkout Table- userId, candyId, priceId, shippingDate
+
+**Admin Table- userId, firstName, lastName, cardNumber, **
+**Candy Table-  candyName, allergies, Ingredients**
+**Checkout Table- userId, candyId, priceId, shippingDate**
  
 **Users should be able to: **
 1) Filter the data retrieved using at least three fields (e.g., filtering movies by category or director)
@@ -27,6 +28,6 @@ Your project should NOT insert, update, or delete records.
 9) The team used Trello or a similar tool for project management (10 points)
 10) In a Word document include User Story, Database schema, and mock up (10 points)
 
-TO-DO:
+**TO-DO:**
 Layout website, setup files, distribute work, add records
 
